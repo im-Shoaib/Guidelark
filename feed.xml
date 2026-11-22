@@ -6,7 +6,15 @@
 <description>Practical budgeting, saving, side-income and debt guides for students and people on small incomes. No jargon and no get-rich-quick promises.</description>
 <language>en</language>
 <atom:link href="https://guidelark.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 21 Nov 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 22 Nov 2026 08:00:00 +0000</lastBuildDate>
+<item>
+<title>How to Negotiate Rent (And Actually Get a Yes)</title>
+<link>https://guidelark.com/blog/negotiate-your-rent/</link>
+<guid isPermaLink="true">https://guidelark.com/blog/negotiate-your-rent/</guid>
+<pubDate>Sun, 22 Nov 2026 08:00:00 +0000</pubDate>
+<category>Saving</category>
+<description>How to negotiate rent before you sign or at renewal: research comparable units, pick your number, use simple scripts, and what to offer in return.</description>
+</item>
 <item>
 <title>How to Open a Bank Account: A Beginner&#39;s Guide</title>
 <link>https://guidelark.com/blog/open-first-bank-account/</link>
@@ -158,14 +166,6 @@
 <pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
 <category>Budgeting</category>
 <description>Learn how to budget with irregular income: pay yourself a steady salary, build a buffer, and handle taxes without the monthly guesswork.</description>
-</item>
-<item>
-<title>Biweekly Budget Template: Plan Your Money Paycheck by Paycheck</title>
-<link>https://guidelark.com/blog/biweekly-budget-template/</link>
-<guid isPermaLink="true">https://guidelark.com/blog/biweekly-budget-template/</guid>
-<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
-<category>Templates</category>
-<description>Paid every two weeks? This free biweekly budget template shows which bills each paycheck must cover, spots short paychecks and three-payday months.</description>
 </item>
 </channel>
 </rss>
