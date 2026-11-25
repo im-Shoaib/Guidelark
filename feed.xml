@@ -6,7 +6,15 @@
 <description>Practical budgeting, saving, side-income and debt guides for students and people on small incomes. No jargon and no get-rich-quick promises.</description>
 <language>en</language>
 <atom:link href="https://guidelark.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 22 Nov 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 25 Nov 2026 08:00:00 +0000</lastBuildDate>
+<item>
+<title>How to Save for a House Deposit on a Low Income</title>
+<link>https://guidelark.com/blog/save-for-house-deposit-low-income/</link>
+<guid isPermaLink="true">https://guidelark.com/blog/save-for-house-deposit-low-income/</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<category>Saving</category>
+<description>How to save for a house deposit on a low income: set a realistic target, automate saving, cut big costs, grow income and use first-buyer programs.</description>
+</item>
 <item>
 <title>How to Negotiate Rent (And Actually Get a Yes)</title>
 <link>https://guidelark.com/blog/negotiate-your-rent/</link>
@@ -158,14 +166,6 @@
 <pubDate>Fri, 16 Oct 2026 08:00:00 +0000</pubDate>
 <category>Debt</category>
 <description>Learn how to build credit from scratch in the US: secured cards, authorized users, credit-builder loans, and a 12-month plan. No hype, just steps.</description>
-</item>
-<item>
-<title>How to Budget With Irregular Income: A Simple System</title>
-<link>https://guidelark.com/blog/budget-with-irregular-income/</link>
-<guid isPermaLink="true">https://guidelark.com/blog/budget-with-irregular-income/</guid>
-<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
-<category>Budgeting</category>
-<description>Learn how to budget with irregular income: pay yourself a steady salary, build a buffer, and handle taxes without the monthly guesswork.</description>
 </item>
 </channel>
 </rss>
