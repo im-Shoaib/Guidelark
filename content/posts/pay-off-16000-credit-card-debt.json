@@ -9,7 +9,14 @@
   "featured": false,
   "figure": "$611",
   "figureLabel": "a month clears $16,000 in 3 years",
-  "ogImage": "assets/img/og/pay-off-16000-credit-card-debt.png",
+  "cover": {
+    "src": "assets/img/posts/cover-a7dlb-1200x675.webp",
+    "src600": "assets/img/posts/cover-a7dlb-600x338.webp",
+    "w": 1200,
+    "h": 675,
+    "alt": "Three blank cards on a wooden table next to a notebook with a hand-drawn falling line chart and a jar of coins"
+  },
+  "ogImage": "assets/img/og/cover-a7dlb.jpg",
   "seoTitle": "How to Pay Off $16,000 in Credit Card Debt (Real Numbers)",
   "keywords": "how to pay off 16000 in credit card debt pay off 16k credit card debt how long to pay off 16000 credit card debt pay off 17000 credit card debt large credit card debt payoff plan",
   "takeaways": [
