@@ -6,7 +6,15 @@
 <description>Practical budgeting, saving, side-income and debt guides for students and people on small incomes. No jargon and no get-rich-quick promises.</description>
 <language>en</language>
 <atom:link href="https://guidelark.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 08:00:00 +0000</lastBuildDate>
+<item>
+<title>What&#39;s Your Money Personality? A 10-Question Quiz</title>
+<link>https://guidelark.com/blog/money-personality-quiz/</link>
+<guid isPermaLink="true">https://guidelark.com/blog/money-personality-quiz/</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<category>Budgeting</category>
+<description>Take the 10-question money personality quiz. Find out if you are a Saver, Spender, Avoider or Juggler, and which three guides to read first.</description>
+</item>
 <item>
 <title>Can&#39;t Pay Your Bills? A Calm Step-by-Step Triage Guide</title>
 <link>https://guidelark.com/blog/cant-pay-my-bills/</link>
@@ -158,14 +166,6 @@
 <pubDate>Sun, 01 Nov 2026 08:00:00 +0000</pubDate>
 <category>Earning</category>
 <description>How to negotiate your salary, even for your first job: research the range, pick a number, use simple scripts and handle a no. With real numbers.</description>
-</item>
-<item>
-<title>How to Pay Off Credit Card Debt Fast: A Step-by-Step Plan</title>
-<link>https://guidelark.com/blog/pay-off-credit-card-debt-fast/</link>
-<guid isPermaLink="true">https://guidelark.com/blog/pay-off-credit-card-debt-fast/</guid>
-<pubDate>Sat, 31 Oct 2026 08:00:00 +0000</pubDate>
-<category>Debt</category>
-<description>How to pay off credit card debt fast: 5 steps, a payoff table for $5,000 to $20,000, the fastest methods compared, and a worked example with real numbers.</description>
 </item>
 </channel>
 </rss>
