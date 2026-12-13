@@ -6,7 +6,15 @@
 <description>Practical budgeting, saving, side-income and debt guides for students and people on small incomes. No jargon and no get-rich-quick promises.</description>
 <language>en</language>
 <atom:link href="https://guidelark.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 08:00:00 +0000</lastBuildDate>
+<item>
+<title>How Couples Split Bills Fairly (Even on Unequal Pay)</title>
+<link>https://guidelark.com/blog/how-couples-split-bills/</link>
+<guid isPermaLink="true">https://guidelark.com/blog/how-couples-split-bills/</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0000</pubDate>
+<category>Budgeting</category>
+<description>How couples split bills fairly when one earns more: half and half vs split by income, joint vs separate accounts, and a worked example.</description>
+</item>
 <item>
 <title>Does Buy Now Pay Later Affect Your Credit Score?</title>
 <link>https://guidelark.com/blog/buy-now-pay-later-credit-score/</link>
@@ -158,14 +166,6 @@
 <pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
 <category>Budgeting</category>
 <description>How much does it cost to move into an apartment? Every upfront cost, from deposit and fees to utilities and moving, plus a quick estimate by rent.</description>
-</item>
-<item>
-<title>How to Cancel Subscriptions You Don&#39;t Use</title>
-<link>https://guidelark.com/blog/cancel-subscriptions/</link>
-<guid isPermaLink="true">https://guidelark.com/blog/cancel-subscriptions/</guid>
-<pubDate>Wed, 04 Nov 2026 08:00:00 +0000</pubDate>
-<category>Saving</category>
-<description>How to find every subscription you pay for, cancel the ones you don&#39;t use, avoid cancellation traps, and work out what you save in a year.</description>
 </item>
 </channel>
 </rss>
