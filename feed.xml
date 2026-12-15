@@ -6,7 +6,15 @@
 <description>Practical budgeting, saving, side-income and debt guides for students and people on small incomes. No jargon and no get-rich-quick promises.</description>
 <language>en</language>
 <atom:link href="https://guidelark.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 13 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 08:00:00 +0000</lastBuildDate>
+<item>
+<title>The Minimum Payment Trap: What It Really Costs You</title>
+<link>https://guidelark.com/blog/minimum-payment-trap/</link>
+<guid isPermaLink="true">https://guidelark.com/blog/minimum-payment-trap/</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<category>Debt</category>
+<description>The minimum payment trap explained: how card minimums are worked out, what paying only the minimum costs, and how freezing your payment saves years.</description>
+</item>
 <item>
 <title>How Couples Split Bills Fairly (Even on Unequal Pay)</title>
 <link>https://guidelark.com/blog/how-couples-split-bills/</link>
@@ -158,14 +166,6 @@
 <pubDate>Sun, 08 Nov 2026 08:00:00 +0000</pubDate>
 <category>Saving</category>
 <description>Roth IRA vs 401(k) in plain English: how each is taxed, the 2026 limits, a worked example, and the order most beginners should fund them.</description>
-</item>
-<item>
-<title>First Apartment Costs: How Much Money You Need to Move In</title>
-<link>https://guidelark.com/blog/first-apartment-costs/</link>
-<guid isPermaLink="true">https://guidelark.com/blog/first-apartment-costs/</guid>
-<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
-<category>Budgeting</category>
-<description>How much does it cost to move into an apartment? Every upfront cost, from deposit and fees to utilities and moving, plus a quick estimate by rent.</description>
 </item>
 </channel>
 </rss>
