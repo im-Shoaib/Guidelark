@@ -6,7 +6,15 @@
 <description>Practical budgeting, saving, side-income and debt guides for students and people on small incomes. No jargon and no get-rich-quick promises.</description>
 <language>en</language>
 <atom:link href="https://guidelark.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 08:00:00 +0000</lastBuildDate>
+<item>
+<title>Compound Interest Explained Simply (With $50 a Month)</title>
+<link>https://guidelark.com/blog/compound-interest-explained-simply/</link>
+<guid isPermaLink="true">https://guidelark.com/blog/compound-interest-explained-simply/</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<category>Saving</category>
+<description>Compound interest explained simply with $50 a month: why the first years feel slow, what starting eight years earlier is worth, and the catches.</description>
+</item>
 <item>
 <title>Student Loan Repayment Plans 2026: RAP vs Tiered Standard</title>
 <link>https://guidelark.com/blog/student-loan-repayment-2026/</link>
@@ -158,14 +166,6 @@
 <pubDate>Sat, 14 Nov 2026 08:00:00 +0000</pubDate>
 <category>Budgeting</category>
 <description>How to set financial goals you actually reach: turn wishes into SMART goals, put them in order, fit them in your budget and keep them going.</description>
-</item>
-<item>
-<title>How to Read Your Paycheck in the US (2026 Guide)</title>
-<link>https://guidelark.com/blog/how-to-read-your-paycheck/</link>
-<guid isPermaLink="true">https://guidelark.com/blog/how-to-read-your-paycheck/</guid>
-<pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
-<category>Earning</category>
-<description>How to read your paycheck: gross pay, FICA, federal and state tax, pre-tax and post-tax deductions and YTD, with a worked example and a 7-step check.</description>
 </item>
 </channel>
 </rss>
