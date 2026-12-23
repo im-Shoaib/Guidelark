@@ -6,7 +6,15 @@
 <description>Practical budgeting, saving, side-income and debt guides for students and people on small incomes. No jargon and no get-rich-quick promises.</description>
 <language>en</language>
 <atom:link href="https://guidelark.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 08:00:00 +0000</lastBuildDate>
+<item>
+<title>How to Do a Spending Audit in One Afternoon</title>
+<link>https://guidelark.com/blog/spending-audit/</link>
+<guid isPermaLink="true">https://guidelark.com/blog/spending-audit/</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<category>Budgeting</category>
+<description>How to do a spending audit: guess first, pull three months of statements, sort every purchase into categories, and find the gaps worth fixing.</description>
+</item>
 <item>
 <title>Compound Interest Explained Simply (With $50 a Month)</title>
 <link>https://guidelark.com/blog/compound-interest-explained-simply/</link>
@@ -158,14 +166,6 @@
 <pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
 <category>Saving</category>
 <description>How to start investing with little money: what to do first, how much you need, one simple fund, fees to avoid, and what $100 a month can grow into.</description>
-</item>
-<item>
-<title>How to Set Financial Goals You Actually Reach</title>
-<link>https://guidelark.com/blog/set-financial-goals/</link>
-<guid isPermaLink="true">https://guidelark.com/blog/set-financial-goals/</guid>
-<pubDate>Sat, 14 Nov 2026 08:00:00 +0000</pubDate>
-<category>Budgeting</category>
-<description>How to set financial goals you actually reach: turn wishes into SMART goals, put them in order, fit them in your budget and keep them going.</description>
 </item>
 </channel>
 </rss>
