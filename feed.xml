@@ -6,7 +6,15 @@
 <description>Practical budgeting, saving, side-income and debt guides for students and people on small incomes. No jargon and no get-rich-quick promises.</description>
 <language>en</language>
 <atom:link href="https://guidelark.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 26 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 08:00:00 +0000</lastBuildDate>
+<item>
+<title>Net Worth: What It Is and How to Work Out Yours</title>
+<link>https://guidelark.com/blog/how-to-calculate-net-worth/</link>
+<guid isPermaLink="true">https://guidelark.com/blog/how-to-calculate-net-worth/</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<category>Saving</category>
+<description>How to calculate your net worth in four steps, why a negative number is normal in your 20s, and how it moves month by month. Free tracker included.</description>
+</item>
 <item>
 <title>The 52-Week Savings Challenge That Fits a Small Paycheck</title>
 <link>https://guidelark.com/blog/52-week-savings-challenge/</link>
@@ -158,14 +166,6 @@
 <pubDate>Sat, 21 Nov 2026 08:00:00 +0000</pubDate>
 <category>Budgeting</category>
 <description>How to open a bank account for the first time: checking vs savings, bank vs credit union, what to bring, fees to check, and deposit insurance.</description>
-</item>
-<item>
-<title>How to Lower Your Electric Bill Without Changing Your Life</title>
-<link>https://guidelark.com/blog/lower-your-electric-bill/</link>
-<guid isPermaLink="true">https://guidelark.com/blog/lower-your-electric-bill/</guid>
-<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
-<category>Saving</category>
-<description>How to lower your electric bill with free habits and cheap fixes: thermostat, standby power, laundry, LEDs and drafts, with a worked example.</description>
 </item>
 </channel>
 </rss>
