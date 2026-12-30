@@ -15,13 +15,19 @@
     });
   }
 
-  /* Theme */
+  /* Theme: light is the default for first-time visitors, whatever the
+     system setting. Dark only applies when the visitor picks it here. */
   var themeBtn = $('#theme');
+  var themeMeta = $('meta[name="theme-color"]');
+  var syncThemeMeta = function () {
+    if (themeMeta) themeMeta.setAttribute('content',
+      html.getAttribute('data-theme') === 'dark' ? '#0e1420' : '#fbfcf8');
+  };
+  syncThemeMeta();
   if (themeBtn) themeBtn.addEventListener('click', function () {
-    var dark = html.getAttribute('data-theme') === 'dark' ||
-      (!html.getAttribute('data-theme') && matchMedia('(prefers-color-scheme: dark)').matches);
-    var next = dark ? 'light' : 'dark';
+    var next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     html.setAttribute('data-theme', next);
+    syncThemeMeta();
     try { localStorage.setItem('theme', next); } catch (e) {}
   });
 
