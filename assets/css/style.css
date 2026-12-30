@@ -46,19 +46,6 @@
   --card: #13203f;
   color-scheme: dark;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --paper: #0e1830;
-    --ink: #eef3ea;
-    --muted: #a7b3c9;
-    --bar: #16254a;
-    --line: #2c3d63;
-    --green: #86d8a8;
-    --red: #ff9c8c;
-    --card: #13203f;
-    color-scheme: dark;
-  }
-}
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 1.5rem; }
@@ -98,10 +85,6 @@ button { cursor: pointer; }
 .icon-btn svg { width: 1.35rem; height: 1.35rem; }
 .menu-btn { display: none; }
 :root[data-theme="dark"] .i-moon, :root:not([data-theme="dark"]) .i-sun { display: none; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .i-moon { display: none; }
-  :root:not([data-theme="light"]) .i-sun { display: block; }
-}
 @media (max-width: 52rem) {
   .menu-btn { display: grid; }
   .nav { display: none; position: absolute; left: 0; right: 0; top: 100%; z-index: 10; flex-direction: column; gap: 0; background: var(--paper); border-bottom: 2px solid var(--ink); padding: 0.5rem var(--gap) 1rem; }
